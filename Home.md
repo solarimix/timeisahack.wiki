@@ -1,6 +1,9 @@
 Welcome to the timeisahack wiki!
 
+  
+Today's DreamSpell Oracle:
 
-<http://github.com/>.
 
-![](https://raw.githubusercontent.com/ICHING64HEXAGRAMS/timeisahack/master/julai_pattern.png)
+    <script type="text/javascript" src="DawnDreamers.js"></script> </span>
+    
+
